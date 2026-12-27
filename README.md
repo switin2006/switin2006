@@ -1,66 +1,86 @@
-<h1 align="center">Hi 👋, I'm Switin </h1>
-
-<!-- Moving Typing Text Animation -->
 <p align="center">
-  <a href="https://github.com/denvercoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast;Competitive+Programmer;Software+Developer" alt="Typing SVG" />
-  </a>
+  <img src="assets/header.svg" alt="Switin Mechineni. I build AI agents, and the tools that check their work." width="100%" />
 </p>
 
-<h3 align="center">
-A passionate developer from India with a strong interest in Machine Learning, particularly the mathematical foundations behind ML models. I enjoy problem solving, algorithms, and building deep intuition for how systems work under the hood.
-</h3>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=switin2006&label=Profile%20views&color=0e75b6&style=flat" alt="switin2006" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/switin-mechineni-5120a5299/"><img src="https://img.shields.io/badge/LinkedIn-E8891C?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://codeforces.com/profile/switin_19"><img src="https://img.shields.io/badge/Codeforces-E8891C?style=flat-square" alt="Codeforces" /></a>
+  <a href="https://leetcode.com/u/switin_incredulous06/"><img src="https://img.shields.io/badge/LeetCode-E8891C?style=flat-square" alt="LeetCode" /></a>
+  <a href="mailto:switinmechineni@gmail.com"><img src="https://img.shields.io/badge/Email-E8891C?style=flat-square" alt="Email" /></a>
 </p>
 
-- 🔭 I’m currently working on **agentic AI systems and talking-head generation**, focusing on LLM orchestration, tool-calling pipelines, and system-level design for multimodal AI applications.
-- 🏆 I actively participate in **Competitive Programming**, regularly tackling algorithmic problem sets on platforms like Codeforces.
-- 👯 I’m looking to collaborate on **projects aligned with my interests**.
-- 📫 How to reach me: **switinmechineni@gmail.com**
+I'm a developer from India working on coding agents, machine learning and developer tools. I like building things from scratch to see how they work underneath, and I do competitive programming on the side.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/switin-mechineni-5120a5299/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="switin mechineni" height="30" width="40" />
-  </a>
-  <a href="https://codeforces.com/profile/switin_19" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="switin_19" height="30" width="40" />
-  </a>
-  <a href="https://leetcode.com/u/switin_incredulous06/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="switin" height="30" width="40" />
-  </a>
-</p>
+## Featured: Ouro
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
-  </a>
-</p>
+<a href="https://github.com/switin2006/ouro"><img src="https://raw.githubusercontent.com/switin2006/ouro/main/assets/ouro.svg" alt="Ouro logo" width="110" align="right" /></a>
+
+**[Ouro](https://github.com/switin2006/ouro) is a coding agent that proves its bug fixes.** It writes a test that fails because of the bug, makes the fix, then shows the same test passing. Use it in your terminal, or label a GitHub issue and get a pull request. It's written in Python without an agent framework.
+
+```bash
+pip install ouro-cli
+```
+
+[Code](https://github.com/switin2006/ouro) · [PyPI](https://pypi.org/project/ouro-cli/) · [See a pull request it opened](https://github.com/switin2006/ouro-demo/pull/5)
+
+## More projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [AgentTripwire](https://github.com/switin2006/agent-tripwire)
+
+Tests whether AI coding agents cross security lines while doing ordinary engineering work. Five isolated environments, graded on what the agent leaves on disk.
+
+`Python` `Docker` `AI safety`
+
+</td>
+<td width="50%" valign="top">
+
+### [AI vs Real](https://github.com/switin2006/AI-Vs-Real)
+
+Detects AI-generated images and explains why. About 91% accuracy on Midjourney v6, a generator it never saw in training.
+
+`PyTorch` `CoAtNet` `Llama 3.2 Vision`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [TinyForge](https://github.com/havish-coder/GitFromScratch)
+
+Git and a GitHub-style server, rebuilt from scratch. Its objects match real Git's byte for byte. Built with [havish-coder](https://github.com/havish-coder).
+
+`Python` `FastAPI` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### [Talking Heads](https://github.com/havish-coder/Talking_heads)
+
+Turns a photo, an audio clip and hand poses into a talking half-body video. Adapts EchoMimicV2 to CogVideoX. Built with [havish-coder](https://github.com/havish-coder).
+
+`Diffusion transformers` `Wav2Vec2`
+
+</td>
+</tr>
+</table>
+
+**In progress:** [RefGate](https://github.com/switin2006/refgate), a small Git hosting platform focused on staying consistent when people push at the same time or the server crashes.
+
+## Tools I use
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=switin2006&show_icons=true&locale=en" alt="switin2006" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="38" height="38" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="38" height="38" />&nbsp;&nbsp;
 </p>
