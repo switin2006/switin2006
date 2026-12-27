@@ -14,16 +14,16 @@ I'm a developer from India. Most of my work is on AI agents and machine learning
 ## What I work on
 
 **🤖 AI agents**<br />
-I build coding agents from scratch, without agent frameworks: the model loop, tool calling, memory and subagents. The question I keep coming back to is how an agent can prove its work instead of just saying "done". <sub>See [Ouro](https://github.com/switin2006/ouro)</sub>
+I build coding agents from scratch, without agent frameworks: the model loop, tool calling, memory and subagents. The question I keep coming back to is how an agent can prove its work instead of just saying "done". See [Ouro](https://github.com/switin2006/ouro).
 
 **🛡️ Agent safety and evaluation**<br />
-I test what coding agents do when nobody is watching for it, such as leaking a credential while finishing an ordinary task. I care about judging what an agent actually did, not what it reports. <sub>See [AgentTripwire](https://github.com/switin2006/agent-tripwire)</sub>
+I test what coding agents do when nobody is watching for it, such as leaking a credential while finishing an ordinary task. I care about judging what an agent actually did, not what it reports. See [AgentTripwire](https://github.com/switin2006/agent-tripwire).
 
 **👁️ Generative vision**<br />
-I work on both sides: generating talking-head video from a photo and audio, and detecting AI-generated images, including ones from generators the detector has never seen. <sub>See [Talking Heads](https://github.com/havish-coder/Talking_heads), [AI vs Real](https://github.com/switin2006/AI-Vs-Real)</sub>
+I work on both sides: generating talking-head video from a photo and audio, and detecting AI-generated images, including ones from generators the detector has never seen. See [Talking Heads](https://github.com/havish-coder/Talking_heads), [AI vs Real](https://github.com/switin2006/AI-Vs-Real).
 
 **⚙️ Systems from first principles**<br />
-I rebuild tools I use every day to understand them. Right now that's Git and Git hosting: how objects are stored, how merges work, and how a server stays correct when two people push at once. <sub>See [TinyForge](https://github.com/havish-coder/GitFromScratch), [RefGate](https://github.com/switin2006/refgate)</sub>
+I rebuild tools I use every day to understand them. Right now that's Git and Git hosting: how objects are stored, how merges work, and how a server stays correct when two people push at once. See [TinyForge](https://github.com/havish-coder/GitFromScratch), [RefGate](https://github.com/switin2006/refgate).
 
 **🏆 Competitive programming**<br />
 I solve algorithm problems on [Codeforces](https://codeforces.com/profile/switin_19) and [LeetCode](https://leetcode.com/u/switin_incredulous06/).
