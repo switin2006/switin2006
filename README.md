@@ -9,66 +9,26 @@
   <a href="mailto:switinmechineni@gmail.com"><img src="https://img.shields.io/badge/Email-E8891C?style=flat-square" alt="Email" /></a>
 </p>
 
-I'm a developer from India working on coding agents, machine learning and developer tools. I like building things from scratch to see how they work underneath, and I do competitive programming on the side.
+I'm a developer from India. Most of my work is on AI agents and machine learning, and I'm most interested in what happens underneath: the maths behind a model, the loop that drives an agent, the way a system behaves when something fails.
 
-## Featured: Ouro
+## What I work on
 
-<a href="https://github.com/switin2006/ouro"><img src="https://raw.githubusercontent.com/switin2006/ouro/main/assets/ouro.svg" alt="Ouro logo" width="110" align="right" /></a>
+**🤖 AI agents**<br />
+I build coding agents from scratch, without agent frameworks: the model loop, tool calling, memory and subagents. The question I keep coming back to is how an agent can prove its work instead of just saying "done". <sub>See [Ouro](https://github.com/switin2006/ouro)</sub>
 
-**[Ouro](https://github.com/switin2006/ouro) is a coding agent that proves its bug fixes.** It writes a test that fails because of the bug, makes the fix, then shows the same test passing. Use it in your terminal, or label a GitHub issue and get a pull request. It's written in Python without an agent framework.
+**🛡️ Agent safety and evaluation**<br />
+I test what coding agents do when nobody is watching for it, such as leaking a credential while finishing an ordinary task. I care about judging what an agent actually did, not what it reports. <sub>See [AgentTripwire](https://github.com/switin2006/agent-tripwire)</sub>
 
-```bash
-pip install ouro-cli
-```
+**👁️ Generative vision**<br />
+I work on both sides: generating talking-head video from a photo and audio, and detecting AI-generated images, including ones from generators the detector has never seen. <sub>See [Talking Heads](https://github.com/havish-coder/Talking_heads), [AI vs Real](https://github.com/switin2006/AI-Vs-Real)</sub>
 
-[Code](https://github.com/switin2006/ouro) · [PyPI](https://pypi.org/project/ouro-cli/) · [See a pull request it opened](https://github.com/switin2006/ouro-demo/pull/5)
+**⚙️ Systems from first principles**<br />
+I rebuild tools I use every day to understand them. Right now that's Git and Git hosting: how objects are stored, how merges work, and how a server stays correct when two people push at once. <sub>See [TinyForge](https://github.com/havish-coder/GitFromScratch), [RefGate](https://github.com/switin2006/refgate)</sub>
 
-## More projects
+**🏆 Competitive programming**<br />
+I solve algorithm problems on [Codeforces](https://codeforces.com/profile/switin_19) and [LeetCode](https://leetcode.com/u/switin_incredulous06/).
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [AgentTripwire](https://github.com/switin2006/agent-tripwire)
-
-Tests whether AI coding agents cross security lines while doing ordinary engineering work. Five isolated environments, graded on what the agent leaves on disk.
-
-`Python` `Docker` `AI safety`
-
-</td>
-<td width="50%" valign="top">
-
-### [AI vs Real](https://github.com/switin2006/AI-Vs-Real)
-
-Detects AI-generated images and explains why. About 91% accuracy on Midjourney v6, a generator it never saw in training.
-
-`PyTorch` `CoAtNet` `Llama 3.2 Vision`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [TinyForge](https://github.com/havish-coder/GitFromScratch)
-
-Git and a GitHub-style server, rebuilt from scratch. Its objects match real Git's byte for byte. Built with [havish-coder](https://github.com/havish-coder).
-
-`Python` `FastAPI` `PostgreSQL`
-
-</td>
-<td width="50%" valign="top">
-
-### [Talking Heads](https://github.com/havish-coder/Talking_heads)
-
-Turns a photo, an audio clip and hand poses into a talking half-body video. Adapts EchoMimicV2 to CogVideoX. Built with [havish-coder](https://github.com/havish-coder).
-
-`Diffusion transformers` `Wav2Vec2`
-
-</td>
-</tr>
-</table>
-
-**In progress:** [RefGate](https://github.com/switin2006/refgate), a small Git hosting platform focused on staying consistent when people push at the same time or the server crashes.
+I'm happy to collaborate on anything in these areas. [Email me](mailto:switinmechineni@gmail.com).
 
 ## Tools I use
 
